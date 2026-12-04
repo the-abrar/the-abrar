@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/stats.svg" alt="141 commits, 2 pull requests, 9 stars, 40 best streak" width="100%" />
+  <img src="assets/stats.svg" alt="141 commits, 5 pull requests, 17 stars, 40 best streak" width="100%" />
 </p>
 
 <p align="center">
