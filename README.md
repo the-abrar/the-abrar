@@ -34,7 +34,7 @@ Electrical & Computer Engineering Student | Software & Systems Developer | AI/ML
 
 ---
 
-* 🎓 I'm an **Electrical & Computer Engineering student** at the **Open University of Sri Lanka**.
+* 🎓 I'm an ** Computer Engineering student** at the **Open University of Sri Lanka**.
 * 💻 Passionate about **software development, AI, machine learning, and modern application development**.
 * 📱 I develop **Android and cross-platform applications using Flutter**.
 * 🌐 I build modern and responsive **websites and web applications**.
