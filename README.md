@@ -25,7 +25,7 @@
 <h1 align="center">Hi 👋, I'm M.J. Mohammed Abrar</h1>
 
 <h3 align="center">
-Electrical & Computer Engineering Student | Software & Systems Developer | AI/ML Enthusiast
+Computer Engineering Student | Software & Systems Developer | AI/ML Enthusiast
 </h3>
 
 <p align="center">
