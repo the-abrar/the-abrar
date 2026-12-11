@@ -109,24 +109,7 @@ I build SaaS and AI-powered web applications, from database design to the interf
 <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman,npm,anaconda&theme=dark" />
 </p>
 
-<img src="assets/h-github-stats.svg" alt="GitHub Stats" width="100%" />
 
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=the-abrar&show_icons=true&theme=dark&bg_color=131a24&title_color=3fdc5e&icon_color=3fdc5e&text_color=c9d1d9&border_color=222c3a&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=the-abrar&layout=compact&theme=dark&bg_color=131a24&title_color=3fdc5e&text_color=c9d1d9&border_color=222c3a" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=the-abrar&theme=dark&background=131a24&ring=3fdc5e&fire=3fdc5e&currStreakLabel=3fdc5e&border=222c3a" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=the-abrar&theme=react-dark&bg_color=0d1117&color=3fdc5e&line=3fdc5e&point=ffffff&area=true&area_color=3fdc5e&hide_border=true" />
-</p>
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=the-abrar&theme=darkhub&no-frame=true&margin-w=10" />
-</p>
 
 <img src="assets/h-areas-of-interest.svg" alt="Areas of Interest" width="100%" />
 
