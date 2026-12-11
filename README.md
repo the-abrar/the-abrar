@@ -22,10 +22,10 @@
   <img src="assets/activity.svg" alt="Activity" width="100%" />
 </p>
 
-<h1 align="center">Hi 👋, I'm M.J. Mohammed Abrar</h1>
+<h1 align="center">M.J. Mohammed Abrar</h1>
 
 <h3 align="center">
-**Full-Stack Developer · Next.js · TypeScript · FastAPI · PostgreSQL**
+Full-Stack Developer · Next.js · TypeScript · FastAPI · PostgreSQL
 </h3>
 
 <p align="center">
